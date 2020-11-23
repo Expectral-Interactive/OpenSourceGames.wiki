@@ -1,1 +1,1 @@
-Bienvenid@ a la Wiki de nueustro repositorio "OpenSourceGames"!
+Bienvenid@ a la Wiki de nuestro repositorio "OpenSourceGames"!
