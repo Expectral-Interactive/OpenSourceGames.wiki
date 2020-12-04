@@ -96,6 +96,8 @@ ASSETS
 		- Escenarios
 		- Objetos destruibles
 
+Marco Conceptual: https://docs.google.com/presentation/d/1w-re_NvpLGE-jox6FJb6LodLxuhcxSOXfdFm4G-qXqM/edit?usp=sharing
+
 PLANIFICACIÓN (Metas):
 	- 3 MESES PARA HACER EL JUEGO BASE
 	(Queremos evitar el crunch)
